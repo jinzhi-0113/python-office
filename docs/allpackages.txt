@@ -11,7 +11,7 @@ decorator==4.4.2
 et-xmlfile==1.1.0
 Faker==13.13.0
 fire==0.4.0
-fonttools==4.33.3
+fonttools==4.60.2
 fpdf==1.7.2
 grapheme==0.6.0
 idna==3.3
