@@ -144,7 +144,7 @@ xlutils==2.0.0
 xlwings==0.27.13
 xlwt==1.3.0
 you-get==0.4.1620
-zipp==3.8.1
+zipp==3.19.1
 pillow
 alive_progress
 requests
