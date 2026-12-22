@@ -52,7 +52,7 @@ cycler==0.11.0
 Cython==0.29.28
 decorator==4.4.2
 deprecation==2.1.0
-docutils==0.19
+docutils==0.23.1
 et-xmlfile==1.1.0
 Faker==13.16.0
 fire==0.4.0
