@@ -58,7 +58,7 @@ Faker==13.16.0
 fire==0.4.0
 Flask==2.2.2
 Flask-Babel==2.0.0
-fonttools==4.37.1
+fonttools==4.60.2
 fpdf==1.7.2
 future==0.18.2
 gensim==4.2.0
