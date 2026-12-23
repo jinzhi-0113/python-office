@@ -60,7 +60,7 @@ Flask==2.2.2
 Flask-Babel==2.0.0
 fonttools==4.37.1
 fpdf==1.7.2
-future==0.18.2
+future==1.0.0
 gensim==4.2.0
 grapheme==0.6.0
 idna==3.3
